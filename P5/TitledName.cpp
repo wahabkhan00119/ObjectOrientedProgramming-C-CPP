@@ -1,6 +1,6 @@
 #include"TitledName.h"
 #include<iostream>
-TitledName::TitledName():Name{}{}
+TitledName::TitledName():Name(){}
 TitledName::TitledName(const char* Title, const char* fname, const char mname, const char* lname):Name(fname,mname,lname){
     dynamiccopy(Title,title);
 }
