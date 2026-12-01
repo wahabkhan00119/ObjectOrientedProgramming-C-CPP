@@ -13,5 +13,8 @@ int main(){
         nameArray[i]->print();
         std::cout<<std::endl;
     }
+    for (int i{}; i < 3; i++){
+        delete nameArray[i];
+    }
     return 0;
 }
