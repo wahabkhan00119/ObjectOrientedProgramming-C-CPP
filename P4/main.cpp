@@ -13,5 +13,10 @@ int main(){
         nameArray[i]->print();
         std::cout<<std::endl;
     }
+    // output will be Certified F Programmer 3 times
+    // As nameArray holds the address of Name. so the address of name from TitledName, FullName will be in nameArray,
+    // And we don't add virtual so print is present in all classes wth same name so compiler does not know which print to call so it called print of Name as address of Name is in 
+    // nameArray. So compiler called it
+    // Also there is memory leak, we used new but not used delete to delete memory manually.
     return 0;
 }
